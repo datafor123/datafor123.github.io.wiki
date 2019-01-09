@@ -1,10 +1,3 @@
----
-title: "Datafor可视化文档（Pentaho插件1.0版本）"
-keywords: datafor
-tags: [getting_started]
-sidebar: mydoc_sidebar
-permalink: index.html
----
 # Datafor可视化文档（Pentaho插件1.0版本）
 ## 简介
 
